@@ -1,0 +1,7 @@
+/* Clearday colour palette. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt. */
+:root {
+  --clearday-blue: #3A87BC; /* The mark, dark grounds */
+  --deep-blue: #2C6F9E; /* Text on light grounds, backgrounds */
+  --rufous: #A4472A; /* “from Kestrel” on light grounds only */
+  --morning-paper: #F6FAFC; /* Light backgrounds */
+}

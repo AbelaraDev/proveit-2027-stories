@@ -1,0 +1,110 @@
+{
+  "$description": "Design tokens for Corvane Driveline. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt.",
+  "brand": "Corvane Driveline",
+  "promise": "The small plant that agreed to be tested in the open.",
+  "tagline": "Made under one roof. Told straight.",
+  "color": {
+    "machine-green": {
+      "$type": "color",
+      "$value": "#355E4E",
+      "$description": "The mark, dark backgrounds"
+    },
+    "cream": {
+      "$type": "color",
+      "$value": "#E9E3D3",
+      "$description": "Rules and accents on green"
+    },
+    "sage": {
+      "$type": "color",
+      "$value": "#7C8B82",
+      "$description": "Charts, secondary marks"
+    },
+    "paper": {
+      "$type": "color",
+      "$value": "#F4F1E8",
+      "$description": "Light backgrounds"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#1C2420",
+      "$description": "Text, one-colour printing"
+    }
+  },
+  "role": {
+    "primary": "#355E4E",
+    "background-light": "#F4F1E8",
+    "text": "#1C2420",
+    "accent": "#E9E3D3"
+  },
+  "font": {
+    "heading": {
+      "family": "'Barlow', Arial, sans-serif",
+      "weight": 700
+    },
+    "body": {
+      "family": "'Barlow', Arial, sans-serif",
+      "weight": 500
+    },
+    "families": [
+      "Barlow"
+    ]
+  },
+  "logo": {
+    "Mark": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Mark_Colour.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Mark_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Mark_Reverse.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Mark_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Mark_Black.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Mark_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Mark_White.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Mark_White_*px.png"
+      }
+    },
+    "Horizontal": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Horizontal_Colour.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Horizontal_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Horizontal_Reverse.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Horizontal_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Horizontal_Black.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Horizontal_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Horizontal_White.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Horizontal_White_*px.png"
+      }
+    },
+    "Stacked": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Stacked_Colour.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Stacked_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Stacked_Reverse.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Stacked_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Stacked_Black.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Stacked_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Corvane-Driveline_Stacked_White.svg",
+        "png": "02-Logos/PNG/Corvane-Driveline_Stacked_White_*px.png"
+      }
+    }
+  },
+  "clearSpace": "Keep a quarter of the mark’s height clear on every side.",
+  "minimumSize": "The C and its teeth hold at 16 px. The endorsement drops below 56 px of mark height. Signs: the reversed horizontal lockup on a green panel, endorsement included."
+}

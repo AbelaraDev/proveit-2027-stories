@@ -1,0 +1,7 @@
+/* Kindhour colour palette. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt. */
+:root {
+  --night-plum: #4E3558; /* The mark, dark grounds */
+  --moonlight: #FAF6F4; /* Light backgrounds, the moon */
+  --rufous: #A4472A; /* “from Kestrel” on light grounds only */
+  --night-ink: #2A1C30; /* Text on light grounds */
+}

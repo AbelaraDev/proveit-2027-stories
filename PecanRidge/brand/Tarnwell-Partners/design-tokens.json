@@ -1,0 +1,111 @@
+{
+  "$description": "Design tokens for Tarnwell Partners. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt.",
+  "brand": "Tarnwell Partners",
+  "promise": "We say the uncomfortable number out loud.",
+  "tagline": "Shown as it is.",
+  "color": {
+    "oxblood": {
+      "$type": "color",
+      "$value": "#5E1F2C",
+      "$description": "The mark, dark backgrounds"
+    },
+    "rose": {
+      "$type": "color",
+      "$value": "#C9A9A2",
+      "$description": "The ruled record on Oxblood, rules"
+    },
+    "deep-rose": {
+      "$type": "color",
+      "$value": "#A0727A",
+      "$description": "Charts on Paper (Rose alone is too faint to read on a projector)"
+    },
+    "paper": {
+      "$type": "color",
+      "$value": "#F4F0EA",
+      "$description": "Light backgrounds, reversed marks"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#1E1719",
+      "$description": "Text, one-colour printing"
+    }
+  },
+  "role": {
+    "primary": "#5E1F2C",
+    "background-light": "#F4F0EA",
+    "text": "#1E1719",
+    "accent": "#C9A9A2"
+  },
+  "font": {
+    "heading": {
+      "family": "'EB Garamond', Georgia, serif",
+      "weight": 600
+    },
+    "body": {
+      "family": "'Archivo', Arial, sans-serif",
+      "weight": 400
+    },
+    "families": [
+      "EB Garamond",
+      "Archivo"
+    ]
+  },
+  "logo": {
+    "Mark": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Mark_Colour.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Mark_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Mark_Reverse.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Mark_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Mark_Black.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Mark_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Mark_White.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Mark_White_*px.png"
+      }
+    },
+    "Horizontal": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Horizontal_Colour.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Horizontal_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Horizontal_Reverse.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Horizontal_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Horizontal_Black.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Horizontal_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Horizontal_White.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Horizontal_White_*px.png"
+      }
+    },
+    "Stacked": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Stacked_Colour.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Stacked_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Stacked_Reverse.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Stacked_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Stacked_Black.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Stacked_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Tarnwell-Partners_Stacked_White.svg",
+        "png": "02-Logos/PNG/Tarnwell-Partners_Stacked_White_*px.png"
+      }
+    }
+  },
+  "clearSpace": "Keep a margin a quarter of the mark’s width on every side. Nothing else enters it.",
+  "minimumSize": "Mark: 72 px on screen, 12 mm in print, with every ruled line visible. Lockup: PARTNERS at least 12 px tall."
+}

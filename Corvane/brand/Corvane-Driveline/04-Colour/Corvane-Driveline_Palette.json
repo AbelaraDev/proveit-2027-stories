@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Machine Green",
+    "hex": "#355E4E",
+    "rgb": [
+      53,
+      94,
+      78
+    ],
+    "use": "The mark, dark backgrounds"
+  },
+  {
+    "name": "Cream",
+    "hex": "#E9E3D3",
+    "rgb": [
+      233,
+      227,
+      211
+    ],
+    "use": "Rules and accents on green"
+  },
+  {
+    "name": "Sage",
+    "hex": "#7C8B82",
+    "rgb": [
+      124,
+      139,
+      130
+    ],
+    "use": "Charts, secondary marks"
+  },
+  {
+    "name": "Paper",
+    "hex": "#F4F1E8",
+    "rgb": [
+      244,
+      241,
+      232
+    ],
+    "use": "Light backgrounds"
+  },
+  {
+    "name": "Ink",
+    "hex": "#1C2420",
+    "rgb": [
+      28,
+      36,
+      32
+    ],
+    "use": "Text, one-colour printing"
+  }
+]

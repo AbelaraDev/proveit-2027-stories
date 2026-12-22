@@ -1,0 +1,110 @@
+{
+  "$description": "Design tokens for Orrendale Industries. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt.",
+  "brand": "Orrendale Industries",
+  "promise": "A maker you could hand a ten-year program to.",
+  "tagline": "The door is open.",
+  "color": {
+    "north-star-navy": {
+      "$type": "color",
+      "$value": "#14233B",
+      "$description": "The mark, dark backgrounds"
+    },
+    "signal-yellow": {
+      "$type": "color",
+      "$value": "#E8B528",
+      "$description": "One accent: look here, someone owns this"
+    },
+    "steel": {
+      "$type": "color",
+      "$value": "#5D6B7E",
+      "$description": "Charts, secondary text"
+    },
+    "paper": {
+      "$type": "color",
+      "$value": "#F3F1EA",
+      "$description": "Light backgrounds, reversed marks"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#121A26",
+      "$description": "Text"
+    }
+  },
+  "role": {
+    "primary": "#14233B",
+    "background-light": "#F3F1EA",
+    "text": "#121A26",
+    "accent": "#E8B528"
+  },
+  "font": {
+    "heading": {
+      "family": "'Barlow', Arial, sans-serif",
+      "weight": 700
+    },
+    "body": {
+      "family": "'Barlow', Arial, sans-serif",
+      "weight": 500
+    },
+    "families": [
+      "Barlow"
+    ]
+  },
+  "logo": {
+    "Mark": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Mark_Colour.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Mark_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Mark_Reverse.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Mark_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Mark_Black.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Mark_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Mark_White.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Mark_White_*px.png"
+      }
+    },
+    "Horizontal": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Horizontal_Colour.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Horizontal_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Horizontal_Reverse.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Horizontal_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Horizontal_Black.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Horizontal_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Horizontal_White.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Horizontal_White_*px.png"
+      }
+    },
+    "Stacked": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Stacked_Colour.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Stacked_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Stacked_Reverse.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Stacked_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Stacked_Black.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Stacked_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Orrendale-Industries_Stacked_White.svg",
+        "png": "02-Logos/PNG/Orrendale-Industries_Stacked_White_*px.png"
+      }
+    }
+  },
+  "clearSpace": "Keep a quarter of the mark’s height clear on every side.",
+  "minimumSize": "The mark alone below 24 px. The keystone and door hold down to 16 px. Signs: the reversed horizontal lockup on a navy panel."
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "North Star Navy",
+    "hex": "#14233B",
+    "rgb": [
+      20,
+      35,
+      59
+    ],
+    "use": "The mark, dark backgrounds"
+  },
+  {
+    "name": "Signal Yellow",
+    "hex": "#E8B528",
+    "rgb": [
+      232,
+      181,
+      40
+    ],
+    "use": "One accent: look here, someone owns this"
+  },
+  {
+    "name": "Steel",
+    "hex": "#5D6B7E",
+    "rgb": [
+      93,
+      107,
+      126
+    ],
+    "use": "Charts, secondary text"
+  },
+  {
+    "name": "Paper",
+    "hex": "#F3F1EA",
+    "rgb": [
+      243,
+      241,
+      234
+    ],
+    "use": "Light backgrounds, reversed marks"
+  },
+  {
+    "name": "Ink",
+    "hex": "#121A26",
+    "rgb": [
+      18,
+      26,
+      38
+    ],
+    "use": "Text"
+  }
+]

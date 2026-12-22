@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Pecan",
+    "hex": "#6E3B1F",
+    "rgb": [
+      110,
+      59,
+      31
+    ],
+    "use": "The shell, dark backgrounds"
+  },
+  {
+    "name": "Sunrise",
+    "hex": "#F08A24",
+    "rgb": [
+      240,
+      138,
+      36
+    ],
+    "use": "The sun only, plus one rule or word"
+  },
+  {
+    "name": "Flour",
+    "hex": "#F7F0E1",
+    "rgb": [
+      247,
+      240,
+      225
+    ],
+    "use": "Light backgrounds, reversed marks"
+  },
+  {
+    "name": "Crust",
+    "hex": "#2A1D16",
+    "rgb": [
+      42,
+      29,
+      22
+    ],
+    "use": "Text, one-colour printing"
+  }
+]

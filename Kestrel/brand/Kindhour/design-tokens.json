@@ -1,0 +1,106 @@
+{
+  "$description": "Design tokens for Kindhour. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt.",
+  "brand": "Kindhour",
+  "promise": "The kind hour, before bed.",
+  "tagline": "The kind hour, before bed.",
+  "color": {
+    "night-plum": {
+      "$type": "color",
+      "$value": "#4E3558",
+      "$description": "The mark, dark grounds"
+    },
+    "moonlight": {
+      "$type": "color",
+      "$value": "#FAF6F4",
+      "$description": "Light backgrounds, the moon"
+    },
+    "rufous": {
+      "$type": "color",
+      "$value": "#A4472A",
+      "$description": "“from Kestrel” on light grounds only"
+    },
+    "night-ink": {
+      "$type": "color",
+      "$value": "#2A1C30",
+      "$description": "Text on light grounds"
+    }
+  },
+  "role": {
+    "primary": "#4E3558",
+    "background-light": "#FAF6F4",
+    "text": "#2A1C30",
+    "accent": "#A4472A"
+  },
+  "font": {
+    "heading": {
+      "family": "'Instrument Serif', Georgia, serif",
+      "weight": 400
+    },
+    "body": {
+      "family": "'Figtree', Arial, sans-serif",
+      "weight": 400
+    },
+    "families": [
+      "Instrument Serif",
+      "Figtree"
+    ]
+  },
+  "logo": {
+    "Mark": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Kindhour_Mark_Colour.svg",
+        "png": "02-Logos/PNG/Kindhour_Mark_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Kindhour_Mark_Reverse.svg",
+        "png": "02-Logos/PNG/Kindhour_Mark_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Kindhour_Mark_Black.svg",
+        "png": "02-Logos/PNG/Kindhour_Mark_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Kindhour_Mark_White.svg",
+        "png": "02-Logos/PNG/Kindhour_Mark_White_*px.png"
+      }
+    },
+    "Horizontal": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Kindhour_Horizontal_Colour.svg",
+        "png": "02-Logos/PNG/Kindhour_Horizontal_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Kindhour_Horizontal_Reverse.svg",
+        "png": "02-Logos/PNG/Kindhour_Horizontal_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Kindhour_Horizontal_Black.svg",
+        "png": "02-Logos/PNG/Kindhour_Horizontal_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Kindhour_Horizontal_White.svg",
+        "png": "02-Logos/PNG/Kindhour_Horizontal_White_*px.png"
+      }
+    },
+    "Stacked": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Kindhour_Stacked_Colour.svg",
+        "png": "02-Logos/PNG/Kindhour_Stacked_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Kindhour_Stacked_Reverse.svg",
+        "png": "02-Logos/PNG/Kindhour_Stacked_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Kindhour_Stacked_Black.svg",
+        "png": "02-Logos/PNG/Kindhour_Stacked_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Kindhour_Stacked_White.svg",
+        "png": "02-Logos/PNG/Kindhour_Stacked_White_*px.png"
+      }
+    }
+  },
+  "clearSpace": "A quarter of the mark’s height clear on every side.",
+  "minimumSize": "The horizon reads down to 24 px. Below that, use the Kestrel mark."
+}

@@ -1,0 +1,8 @@
+/* Corvane Driveline colour palette. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt. */
+:root {
+  --machine-green: #355E4E; /* The mark, dark backgrounds */
+  --cream: #E9E3D3; /* Rules and accents on green */
+  --sage: #7C8B82; /* Charts, secondary marks */
+  --paper: #F4F1E8; /* Light backgrounds */
+  --ink: #1C2420; /* Text, one-colour printing */
+}

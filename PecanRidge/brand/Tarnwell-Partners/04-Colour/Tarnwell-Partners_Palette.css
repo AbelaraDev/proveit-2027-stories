@@ -1,0 +1,8 @@
+/* Tarnwell Partners colour palette. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt. */
+:root {
+  --oxblood: #5E1F2C; /* The mark, dark backgrounds */
+  --rose: #C9A9A2; /* The ruled record on Oxblood, rules */
+  --deep-rose: #A0727A; /* Charts on Paper (Rose alone is too faint to read on a projector) */
+  --paper: #F4F0EA; /* Light backgrounds, reversed marks */
+  --ink: #1E1719; /* Text, one-colour printing */
+}

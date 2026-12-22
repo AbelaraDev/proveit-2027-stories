@@ -1,0 +1,106 @@
+{
+  "$description": "Design tokens for Clearday. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt.",
+  "brand": "Clearday",
+  "promise": "The morning wash, made simple.",
+  "tagline": "The morning wash, made simple.",
+  "color": {
+    "clearday-blue": {
+      "$type": "color",
+      "$value": "#3A87BC",
+      "$description": "The mark, dark grounds"
+    },
+    "deep-blue": {
+      "$type": "color",
+      "$value": "#2C6F9E",
+      "$description": "Text on light grounds, backgrounds"
+    },
+    "rufous": {
+      "$type": "color",
+      "$value": "#A4472A",
+      "$description": "“from Kestrel” on light grounds only"
+    },
+    "morning-paper": {
+      "$type": "color",
+      "$value": "#F6FAFC",
+      "$description": "Light backgrounds"
+    }
+  },
+  "role": {
+    "primary": "#3A87BC",
+    "background-light": "#F6FAFC",
+    "text": "#2C6F9E",
+    "accent": "#A4472A"
+  },
+  "font": {
+    "heading": {
+      "family": "'Instrument Sans', Arial, sans-serif",
+      "weight": 600
+    },
+    "body": {
+      "family": "'Instrument Sans', Arial, sans-serif",
+      "weight": 400
+    },
+    "families": [
+      "Instrument Sans",
+      "Figtree"
+    ]
+  },
+  "logo": {
+    "Mark": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Clearday_Mark_Colour.svg",
+        "png": "02-Logos/PNG/Clearday_Mark_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Clearday_Mark_Reverse.svg",
+        "png": "02-Logos/PNG/Clearday_Mark_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Clearday_Mark_Black.svg",
+        "png": "02-Logos/PNG/Clearday_Mark_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Clearday_Mark_White.svg",
+        "png": "02-Logos/PNG/Clearday_Mark_White_*px.png"
+      }
+    },
+    "Horizontal": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Clearday_Horizontal_Colour.svg",
+        "png": "02-Logos/PNG/Clearday_Horizontal_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Clearday_Horizontal_Reverse.svg",
+        "png": "02-Logos/PNG/Clearday_Horizontal_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Clearday_Horizontal_Black.svg",
+        "png": "02-Logos/PNG/Clearday_Horizontal_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Clearday_Horizontal_White.svg",
+        "png": "02-Logos/PNG/Clearday_Horizontal_White_*px.png"
+      }
+    },
+    "Stacked": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Clearday_Stacked_Colour.svg",
+        "png": "02-Logos/PNG/Clearday_Stacked_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Clearday_Stacked_Reverse.svg",
+        "png": "02-Logos/PNG/Clearday_Stacked_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Clearday_Stacked_Black.svg",
+        "png": "02-Logos/PNG/Clearday_Stacked_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Clearday_Stacked_White.svg",
+        "png": "02-Logos/PNG/Clearday_Stacked_White_*px.png"
+      }
+    }
+  },
+  "clearSpace": "A quarter of the mark’s height clear on every side.",
+  "minimumSize": "The horizon reads down to 24 px. Below that, use the Kestrel mark."
+}

@@ -1,0 +1,8 @@
+/* Kestrel Health Products colour palette. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt. */
+:root {
+  --rufous: #A4472A; /* The mark, dark backgrounds */
+  --slate: #5D7183; /* The kestrel’s head: second colour */
+  --blush: #C98A6E; /* Charts, soft accents */
+  --paper: #F6EFE6; /* Light backgrounds */
+  --ink: #2A1E1A; /* Text */
+}

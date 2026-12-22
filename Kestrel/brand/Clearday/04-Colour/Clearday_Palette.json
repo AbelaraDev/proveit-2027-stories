@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Clearday Blue",
+    "hex": "#3A87BC",
+    "rgb": [
+      58,
+      135,
+      188
+    ],
+    "use": "The mark, dark grounds"
+  },
+  {
+    "name": "Deep Blue",
+    "hex": "#2C6F9E",
+    "rgb": [
+      44,
+      111,
+      158
+    ],
+    "use": "Text on light grounds, backgrounds"
+  },
+  {
+    "name": "Rufous",
+    "hex": "#A4472A",
+    "rgb": [
+      164,
+      71,
+      42
+    ],
+    "use": "“from Kestrel” on light grounds only"
+  },
+  {
+    "name": "Morning Paper",
+    "hex": "#F6FAFC",
+    "rgb": [
+      246,
+      250,
+      252
+    ],
+    "use": "Light backgrounds"
+  }
+]

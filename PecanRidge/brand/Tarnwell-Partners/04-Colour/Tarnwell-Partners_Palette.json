@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Oxblood",
+    "hex": "#5E1F2C",
+    "rgb": [
+      94,
+      31,
+      44
+    ],
+    "use": "The mark, dark backgrounds"
+  },
+  {
+    "name": "Rose",
+    "hex": "#C9A9A2",
+    "rgb": [
+      201,
+      169,
+      162
+    ],
+    "use": "The ruled record on Oxblood, rules"
+  },
+  {
+    "name": "Deep Rose",
+    "hex": "#A0727A",
+    "rgb": [
+      160,
+      114,
+      122
+    ],
+    "use": "Charts on Paper (Rose alone is too faint to read on a projector)"
+  },
+  {
+    "name": "Paper",
+    "hex": "#F4F0EA",
+    "rgb": [
+      244,
+      240,
+      234
+    ],
+    "use": "Light backgrounds, reversed marks"
+  },
+  {
+    "name": "Ink",
+    "hex": "#1E1719",
+    "rgb": [
+      30,
+      23,
+      25
+    ],
+    "use": "Text, one-colour printing"
+  }
+]

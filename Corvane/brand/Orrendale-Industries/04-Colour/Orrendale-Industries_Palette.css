@@ -1,0 +1,8 @@
+/* Orrendale Industries colour palette. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt. */
+:root {
+  --north-star-navy: #14233B; /* The mark, dark backgrounds */
+  --signal-yellow: #E8B528; /* One accent: look here, someone owns this */
+  --steel: #5D6B7E; /* Charts, secondary text */
+  --paper: #F3F1EA; /* Light backgrounds, reversed marks */
+  --ink: #121A26; /* Text */
+}

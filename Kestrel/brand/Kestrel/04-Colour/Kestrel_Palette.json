@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Rufous",
+    "hex": "#A4472A",
+    "rgb": [
+      164,
+      71,
+      42
+    ],
+    "use": "The mark, dark backgrounds"
+  },
+  {
+    "name": "Slate",
+    "hex": "#5D7183",
+    "rgb": [
+      93,
+      113,
+      131
+    ],
+    "use": "The kestrel’s head: second colour"
+  },
+  {
+    "name": "Blush",
+    "hex": "#C98A6E",
+    "rgb": [
+      201,
+      138,
+      110
+    ],
+    "use": "Charts, soft accents"
+  },
+  {
+    "name": "Paper",
+    "hex": "#F6EFE6",
+    "rgb": [
+      246,
+      239,
+      230
+    ],
+    "use": "Light backgrounds"
+  },
+  {
+    "name": "Ink",
+    "hex": "#2A1E1A",
+    "rgb": [
+      42,
+      30,
+      26
+    ],
+    "use": "Text"
+  }
+]

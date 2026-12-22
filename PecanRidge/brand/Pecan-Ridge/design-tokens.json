@@ -1,0 +1,124 @@
+{
+  "$description": "Design tokens for Pecan Ridge. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt.",
+  "brand": "Pecan Ridge",
+  "promise": "No shelf goes empty because of us.",
+  "tagline": "Baking since 1961.",
+  "color": {
+    "pecan": {
+      "$type": "color",
+      "$value": "#6E3B1F",
+      "$description": "The shell, dark backgrounds"
+    },
+    "sunrise": {
+      "$type": "color",
+      "$value": "#F08A24",
+      "$description": "The sun only, plus one rule or word"
+    },
+    "flour": {
+      "$type": "color",
+      "$value": "#F7F0E1",
+      "$description": "Light backgrounds, reversed marks"
+    },
+    "crust": {
+      "$type": "color",
+      "$value": "#2A1D16",
+      "$description": "Text, one-colour printing"
+    }
+  },
+  "role": {
+    "primary": "#6E3B1F",
+    "background-light": "#F7F0E1",
+    "text": "#2A1D16",
+    "accent": "#F08A24"
+  },
+  "font": {
+    "heading": {
+      "family": "'Fraunces', Georgia, serif",
+      "weight": 800
+    },
+    "body": {
+      "family": "'Inter', Arial, sans-serif",
+      "weight": 400
+    },
+    "families": [
+      "Fraunces",
+      "Inter"
+    ]
+  },
+  "logo": {
+    "Mark": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Mark_Colour.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Mark_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Mark_Reverse.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Mark_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Mark_Black.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Mark_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Mark_White.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Mark_White_*px.png"
+      }
+    },
+    "Horizontal": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Horizontal_Colour.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Horizontal_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Horizontal_Reverse.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Horizontal_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Horizontal_Black.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Horizontal_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Horizontal_White.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Horizontal_White_*px.png"
+      }
+    },
+    "Stacked": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Stacked_Colour.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Stacked_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Stacked_Reverse.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Stacked_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Stacked_Black.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Stacked_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Stacked_White.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Stacked_White_*px.png"
+      }
+    },
+    "Badge": {
+      "Colour": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Badge_Colour.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Badge_Colour_*px.png"
+      },
+      "Reverse": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Badge_Reverse.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Badge_Reverse_*px.png"
+      },
+      "Black": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Badge_Black.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Badge_Black_*px.png"
+      },
+      "White": {
+        "svg": "02-Logos/SVG/Pecan-Ridge_Badge_White.svg",
+        "png": "02-Logos/PNG/Pecan-Ridge_Badge_White_*px.png"
+      }
+    }
+  },
+  "clearSpace": "Keep a margin as wide as the sun on every side. Nothing else enters it.",
+  "minimumSize": "Mark: 72 px on screen, 12 mm in print. Horizontal lockup: wordmark at least 28 px tall on a slide, so the sun dot stays visible."
+}

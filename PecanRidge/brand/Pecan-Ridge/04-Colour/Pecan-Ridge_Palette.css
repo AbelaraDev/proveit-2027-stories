@@ -1,0 +1,7 @@
+/* Pecan Ridge colour palette. Fictional brands designed by Abelara for our ProveIt 2027 demo, based on the three official virtual factories provided by ProveIt. */
+:root {
+  --pecan: #6E3B1F; /* The shell, dark backgrounds */
+  --sunrise: #F08A24; /* The sun only, plus one rule or word */
+  --flour: #F7F0E1; /* Light backgrounds, reversed marks */
+  --crust: #2A1D16; /* Text, one-colour printing */
+}
